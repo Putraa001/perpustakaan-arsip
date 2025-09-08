@@ -1,0 +1,213 @@
+/* Document Page Styles */
+:root {
+    --light-blue: #007BFF;
+    --light-blue-dark: #0056B3;
+    --light-blue-light: #66B2FF;
+    --light-blue-hover: #0069D9;
+    
+    /* Override Bootstrap primary colors */
+    --bs-primary: #007BFF;
+    --bs-primary-rgb: 0, 123, 255;
+}
+
+/* Navbar styling */
+.navbar {
+    background: linear-gradient(135deg, var(--light-blue) 0%, var(--light-blue-dark) 100%) !important;
+    box-shadow: 0 2px 10px rgba(135, 206, 235, 0.3);
+}
+
+.navbar-brand, .navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Card and button styling */
+.btn-primary {
+    background: linear-gradient(135deg, var(--light-blue) 0%, var(--light-blue-dark) 100%);
+    border: none;
+    box-shadow: 0 2px 8px rgba(135, 206, 235, 0.3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--light-blue-hover) 0%, var(--light-blue-dark) 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(135, 206, 235, 0.4);
+}
+
+.btn-outline-primary {
+    border-color: var(--light-blue);
+    color: var(--light-blue-dark);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--light-blue);
+    border-color: var(--light-blue);
+    color: white;
+}
+
+/* Card styling */
+.card {
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Search input styling */
+.form-control:focus {
+    border-color: var(--light-blue);
+    box-shadow: 0 0 0 0.2rem rgba(135, 206, 235, 0.25);
+}
+
+/* Badge styling */
+.badge.bg-primary {
+    background: var(--light-blue) !important;
+}
+
+/* Bootstrap Primary Color Overrides */
+.btn-primary {
+    background-color: var(--light-blue) !important;
+    border-color: var(--light-blue) !important;
+    color: white !important;
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+    background-color: var(--light-blue-hover) !important;
+    border-color: var(--light-blue-hover) !important;
+    color: white !important;
+}
+
+.bg-primary {
+    background-color: var(--light-blue) !important;
+}
+
+.text-primary {
+    color: var(--light-blue) !important;
+}
+
+.border-primary {
+    border-color: var(--light-blue) !important;
+}
+
+.badge.bg-primary {
+    background-color: var(--light-blue) !important;
+}
+
+/* Force override any remaining blue colors */
+.btn-primary, .bg-primary, .text-primary, .border-primary,
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active,
+.btn-primary:not(:disabled):not(.disabled):active,
+.btn-primary:not(:disabled):not(.disabled).active {
+    background-color: var(--light-blue) !important;
+    border-color: var(--light-blue) !important;
+    color: white !important;
+}
+
+/* Stats card styling */
+.stats-card {
+    background: linear-gradient(135deg, var(--light-blue-light) 0%, var(--light-blue) 100%);
+    color: white;
+    border: none;
+}
+
+/* Document card hover effects */
+.document-card {
+    border: 1px solid rgba(135, 206, 235, 0.2) !important;
+    transition: all 0.3s ease;
+}
+
+.document-card:hover {
+    border-color: var(--light-blue) !important;
+    box-shadow: 0 8px 20px rgba(135, 206, 235, 0.3) !important;
+}
+
+/* Active filter styling */
+.list-group-item.active {
+    background-color: var(--light-blue) !important;
+    border-color: var(--light-blue) !important;
+}
+
+/* Pagination styling */
+.pagination .page-link {
+    color: var(--light-blue-dark);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--light-blue);
+    border-color: var(--light-blue);
+}
+
+.pagination .page-link:hover {
+    color: var(--light-blue-hover);
+}
+
+/* Header text styling */
+.text-primary {
+    color: var(--light-blue-dark) !important;
+}
+
+/* Table styling for simple layout */
+.table-header {
+    border: 1px solid var(--light-blue);
+    padding: 0.75rem 0.5rem;
+    background: linear-gradient(135deg, var(--light-blue), var(--light-blue-dark));
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.2;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    margin-bottom: 2px;
+}
+
+.table-cell {
+    border: 1px solid var(--light-blue);
+    padding: 0.75rem 0.5rem;
+    text-align: center;
+    vertical-align: middle;
+    min-height: 60px;
+    font-size: 0.85rem;
+    color: #2c3e50;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.document-item {
+    margin-bottom: 2px;
+    transition: all 0.3s ease;
+}
+
+.document-item:hover {
+    transform: translateY(-1px);
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Sidebar styling for simple layout */
+.sidebar {
+    background: linear-gradient(to bottom, var(--light-blue-light), white);
+    border-right: 2px solid var(--light-blue);
+}
+
+.sidebar h6 {
+    color: var(--light-blue-dark);
+    font-weight: 600;
+}
